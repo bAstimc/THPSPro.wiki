@@ -21,7 +21,11 @@ You can add now the new flag to any static mesh.
 Only the static mesh component can use the collision. Skeletal meshes will ignore it (noticed on Airport NPCs).
 In this game they used two states in physics scenes. The `Default` one is basicly the collision for the camera and `PlayerMovement` for the player/skater. Most times it is good to keep all the collision meshes in the `YourLevel_Markup` Level/Map Asset together at one place. 
 Also name those meshes: `SM_MyMesh_Collision_Markup` and `SM_MyMesh_Collision_Markup_PlayerMovement`.
-Additionally the collision preset has to be set as `CollisionMarkup`. The collision markup is checking the on faces used markup materials (`Shared/Materials/Markup`) and their corresponding AlcatrazPhysicalMaterials(`Shared/PhysicalMaterials`). 
+Additionally the collision preset has to be set as `CollisionMarkup`. 
+
+![grafik](https://github.com/bAstimc/THPSPro/assets/2527400/99639567-0b17-40cb-90ae-d5095fa944ae)
+
+The collision markup is checking the on faces used markup materials (`Shared/Materials/Markup`) and their corresponding AlcatrazPhysicalMaterials(`Shared/PhysicalMaterials`). 
 - MI_Default_NotSkateable (orange)
 - MI_Default_Skateable (blue)
 - MI_Default_VertAir (pink)
