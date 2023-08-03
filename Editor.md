@@ -32,8 +32,8 @@ The collision markup is checking the on faces used markup materials (`Shared/Mat
 - MI_Default_WallRide (purple)
 
 ![grafik](https://github.com/bAstimc/THPSPro/assets/2527400/e4f7f0b0-d69b-4154-b1c1-2d2e7e3ca087)
+The blue material allows to skate on it with basic gravity. The pink one changes the gravity and is used on quarter pipes to bring the skater quicker back down. When NotSkateable and WallRide are used on floors, the player just floats on it. On rails it can be good but that depends on their build.
 
-
-It isn't necessary to use those original ones. The game needs the PhysicalMaterial to decide what happens/allow to the player on that surface, so it is easier to just point that those materials.
+It isn't necessary to use those original ones. The game needs the PhysicalMaterial to decide what happens/allow to the player on that surface. It is easier to just point at those existing materials.
 
 The static mesh asset has to use the collision complexity `complex collision as simple` otherwise the basic UE4 collision won't be there if you haven't created UCX meshes by hand.
