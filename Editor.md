@@ -10,6 +10,10 @@ But here is the other way to edit the editor:
 ## Setup
 - Download the source code
 - run setup.bat
+  - if the error appears: cdn.unrealengine.com/dependencies/UnrealEngine... The remote server returned an error: (403) Forbidden. (WebException)
+  - get this file `Commit.gitdeps.xml` from https://github.com/EpicGames/UnrealEngine/releases/tag/4.24.3-release and replace it in `engine/build/commit.gitdeps.xml`
+
+
 - run GenerateProjectFiles.bat
 - open UE4.sln in VisualStudio
 - set solution configuration to Development Editor and your solution platform to Win64
