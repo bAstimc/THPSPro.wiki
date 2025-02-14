@@ -13,8 +13,9 @@ But here is the other way to edit the editor:
   - if the error appears: cdn.unrealengine.com/dependencies/UnrealEngine... The remote server returned an error: (403) Forbidden. (WebException)
   - get this file `Commit.gitdeps.xml` from https://github.com/EpicGames/UnrealEngine/releases/tag/4.24.3-release and replace it in `engine/build/commit.gitdeps.xml`
 
-
 - run GenerateProjectFiles.bat
+  - if the error appears: GenerateProjectFiles ERROR: Unable to find a valid installation of Visual Studio.  Please check that you have Visual Studio 2017 or Visual Studio 2019 installed, and the MSBuild component is selected as part of your installation.
+  - run VisualStudio Installer and add C++ Gaming + Universal libraries
 - open UE4.sln in VisualStudio
 - set solution configuration to Development Editor and your solution platform to Win64
 - right click on UE4 target and build
